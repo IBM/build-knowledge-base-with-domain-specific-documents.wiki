@@ -1,15 +1,16 @@
 Welcome to the Knowledge Base wiki!
 # Umbrella SI Journey
 
-Knowledge Base: Leverage IBM Cloud, Watson services and Open source technologies to derive insights from unstructured text content generated in various business domains
+Knowledge Base: Leverage IBM Cloud, Watson services, Data Science Experience and Open source technologies to derive insights from unstructured text content generated in various business domains.
 
 # Short Name
 
- Knowledge Base from set of Documents from artifacts generated in the software development and maintenance lifecycle
+ Build a knowledge graph from documents.
 
 # Short Description
 
-Derive engineering insights from unstructured text content from artifacts generated in the software development and maintenance lifecycle using IBM Cloud, IBM Data Science Experience, Python NLTK, Watson services and Orient DB
+One of the biggest challenge in the industry today is, how to make the machines understand the data in the documents just like a human can understand the context and intent of the document by reading it. The first step towards it is to somehow convert the unstructured information (free-floating text and tables text)  to somewhat structured format and then process it further. That’s where Graphs play a major role in giving shape and structure to the unstructured information present in the documents. 
+
 
 # Offering Type
 
@@ -84,4 +85,7 @@ and correlate documents from different sources to augment the relations picked b
 View the entire [Knowledge ] (https://github.com/IBM/build-knowledge-base-with-domain-specific-documents/) Journey, including demos, code, and more!
 
 # Links
-
+(Watson NLU)[https://natural-language-understanding-demo.ng.bluemix.net/]
+(Watson Studio)[https://dataplatform.ibm.com/]
+(Python NLTK)[https://www.nltk.org/]
+(Ultimate Guide to Understand & Implement Natural Language Processing)[https://www.analyticsvidhya.com/blog/2017/01/ultimate-guide-to-understand-implement-natural-language-processing-codes-in-python/]
