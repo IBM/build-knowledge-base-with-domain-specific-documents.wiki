@@ -76,16 +76,19 @@ Title -  Walkthrough on building a knowledge base by mining information stored i
 
 One of the biggest challenge in the industry today is, how to make the machines understand the data in the documents just like a human can understand the context and intent of the document by reading it. The first step towards it is to somehow convert the unstructured information(free-floating text and tables text) to semi-structured format and then process it further. That’s where Graphs play a major role in giving shape and structure to the unstructured information present in the documents. 
 
-The Composite code pattern has been designed to give a detailed description to developers who are keen on building the domain-specific Knowledge Graph. The Code Pattern covers and addresses all the aspects to it, right from the challenges that one can come across while building the knowledge graph and how to resolve them,  how to fine-tuning this code pattern to meet their requirements. This Code pattern makes use of the [Watson NLU]
-(https://natural-language-understanding-demo.ng.bluemix.net/), 
+The Composite code pattern has been designed to give a detailed description to developers who are keen on building the domain-specific Knowledge Graph. The Code Pattern covers and addresses all the aspects to it, right from the challenges that one can come across while building the knowledge graph and how to resolve them,  how to fine-tuning this code pattern to meet their requirements. This Code pattern makes use of the [Watson NLU](https://natural-language-understanding-demo.ng.bluemix.net/), 
 Extend Watson text Classification Code Pattern to augment the entities picked by [Watson NLU]
 (https://developer.ibm.com/code/patterns/extend-watson-text-classification/) ,
 and correlate documents from different sources to augment the relations picked by [Watson NLU](https://developer.ibm.com/code/patterns/watson-document-correlation/). Basically, it makes the best of both the worlds- rule-based and dynamic Watson NLU. Then the results are filtered to meet the needs of that domain.
 
-View the entire [Knowledge ] (https://github.com/IBM/build-knowledge-base-with-domain-specific-documents/) Journey, including demos, code, and more!
+View the entire [Knowledge graph](https://github.com/IBM/build-knowledge-base-with-domain-specific-documents/) Journey, including demos, code, and more!
 
 # Links
+
 * (Watson NLU)[https://natural-language-understanding-demo.ng.bluemix.net/]
+
 * (Watson Studio)[https://dataplatform.ibm.com/]
+
 * (Python NLTK)[https://www.nltk.org/]
+
 * (Ultimate Guide to Understand & Implement Natural Language Processing)[https://www.analyticsvidhya.com/blog/2017/01/ultimate-guide-to-understand-implement-natural-language-processing-codes-in-python/]
