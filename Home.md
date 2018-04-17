@@ -85,7 +85,7 @@ and correlate documents from different sources to augment the relations picked b
 View the entire [Knowledge ] (https://github.com/IBM/build-knowledge-base-with-domain-specific-documents/) Journey, including demos, code, and more!
 
 # Links
-(Watson NLU)[https://natural-language-understanding-demo.ng.bluemix.net/]
-(Watson Studio)[https://dataplatform.ibm.com/]
-(Python NLTK)[https://www.nltk.org/]
-(Ultimate Guide to Understand & Implement Natural Language Processing)[https://www.analyticsvidhya.com/blog/2017/01/ultimate-guide-to-understand-implement-natural-language-processing-codes-in-python/]
+* (Watson NLU)[https://natural-language-understanding-demo.ng.bluemix.net/]
+* (Watson Studio)[https://dataplatform.ibm.com/]
+* (Python NLTK)[https://www.nltk.org/]
+* (Ultimate Guide to Understand & Implement Natural Language Processing)[https://www.analyticsvidhya.com/blog/2017/01/ultimate-guide-to-understand-implement-natural-language-processing-codes-in-python/]
