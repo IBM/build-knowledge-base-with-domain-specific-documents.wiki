@@ -27,7 +27,7 @@ What makes this Code Pattern valuable:
  
 # Author
 
-By [Neha Setia]()
+By [Neha Setia](https://www.linkedin.com/in/nehasetia), [Shikha Maheshwari](https://www.linkedin.com/in/shikha-maheshwari-b2352921/), [Vishal Chahal](https://www.linkedin.com/in/vishalchahal/), [Manjula Hosurmath](https://www.linkedin.com/in/manjula-g-hosurmath-0b47031/)
 
 # Code
 
