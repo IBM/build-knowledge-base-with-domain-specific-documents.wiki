@@ -39,7 +39,7 @@ N/A
 
 # Video
 
-https://youtu.be/lC2-h2ac_Jg
+[![](http://img.youtube.com/vi/qMUDB7k8x3I/hqdefault.jpg)](https://youtu.be/qMUDB7k8x3I)
 
 # Overview
 
