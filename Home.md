@@ -27,7 +27,7 @@ What makes this Code Pattern valuable:
  
 # Author
 
-By [Neha Setia](https://www.linkedin.com/in/nehasetia), [Shikha Maheshwari](https://www.linkedin.com/in/shikha-maheshwari-b2352921/), [Vishal Chahal](https://developer.ibm.com/code/advocates/vishal-chahal), [Manjula Hosurmath](https://developer.ibm.com/code/advocates/manjula-hosurmath)
+By [Neha Setia](https://www.linkedin.com/in/nehasetia),  [Vishal Chahal](https://developer.ibm.com/code/advocates/vishal-chahal), [Manjula Hosurmath](https://developer.ibm.com/code/advocates/manjula-hosurmath)
 
 # Code
 
